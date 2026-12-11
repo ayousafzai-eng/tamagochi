@@ -1,5 +1,5 @@
 input.onGesture(Gesture.TiltLeft, function () {
-    music.play(music.stringPlayable("C5 C C5 C C5 C C5 C ", 120), music.PlaybackMode.InBackground)
+    music.play(music.stringPlayable("C5 C C5 C C5 C C5 C ", 120), music.PlaybackMode.LoopingInBackground)
     basic.showLeds(`
         . . # . .
         . # . # .
@@ -42,41 +42,95 @@ input.onGesture(Gesture.TiltLeft, function () {
         # # # # #
         # # # # #
         `)
-})
-input.onGesture(Gesture.TiltRight, function () {
     basic.showLeds(`
-        . . # . .
-        . # . # .
-        . # # # .
-        . # . # .
-        . # # # .
-        `)
-    basic.showLeds(`
-        . # # # .
-        . # . # .
-        . # . # .
-        . # # # .
-        . . # . .
-        `)
-    basic.showLeds(`
-        . # . # .
-        . # . # .
-        . # # # .
-        . # # # .
-        # . # . #
-        `)
-    basic.showLeds(`
-        . # . # .
-        . # # # .
-        . . # . .
-        . # # # .
+        . # # . .
+        # # # # .
+        # . . # .
+        . # # . .
         # # # # #
         `)
+    basic.pause(500)
     basic.showLeds(`
+        . . . . .
+        . . # # #
+        . . # # #
         . . # . .
-        . . # . .
-        . # # # .
-        # # # # #
         # # # # #
         `)
+    basic.pause(500)
+    basic.showLeds(`
+        . . # # .
+        . # # # #
+        . # . . #
+        . . # # .
+        # # # # #
+        `)
+    basic.pause(500)
+    basic.showLeds(`
+        . . . # #
+        . . # . .
+        . . # . .
+        . . . # #
+        # # # # #
+        `)
+    basic.pause(500)
+    basic.showLeds(`
+        . . . . #
+        . . . # .
+        . . . # .
+        . . . . #
+        # # # # #
+        `)
+    basic.pause(500)
+    basic.showLeds(`
+        . # # # .
+        . # . # .
+        . # # # .
+        . # . # .
+        . . # . .
+        `)
+    basic.showLeds(`
+        . . # . .
+        . # # # .
+        . # . # .
+        . # . # .
+        . # . # .
+        `)
+    basic.showLeds(`
+        . # # # .
+        . . # . .
+        . # # # .
+        . # . # .
+        . # . # .
+        `)
+    basic.showLeds(`
+        # # # # #
+        . # # # .
+        . . # . .
+        . # # # .
+        . # . # .
+        `)
+    basic.showLeds(`
+        # # # # #
+        # # # # #
+        . # # # .
+        . . # . .
+        . # # # .
+        `)
+    basic.showLeds(`
+        # # # # #
+        # # # # #
+        . # # # .
+        . . # . .
+        . . # . .
+        `)
+    basic.showLeds(`
+        # # # # #
+        # # # # #
+        # # # # #
+        . # # # .
+        . . # . .
+        `)
+    music.stopMelody(MelodyStopOptions.All)
+    basic.clearScreen()
 })
